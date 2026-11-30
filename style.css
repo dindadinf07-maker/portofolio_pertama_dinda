@@ -554,3 +554,41 @@ footer a:hover{
     transform: translateY(-1px) scale(1.08);
     box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.15);
 }
+
+/* Pengaturan khusus untuk layar HP */
+@media screen and (max-width: 768px) {
+  /* Mencegah halaman geser ke samping */
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Merapikan menu navigasi atas */
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  /* Mengubah susunan kartu dari sampingan menjadi atas-bawah */
+  .card, .pengalaman-item, .container-kartu {
+    flex-direction: column !important;
+    width: 90% !important;
+    margin: 15px auto !important;
+    padding: 15px !important;
+  }
+
+  /* Menyesuaikan kotak teks agar penuh 100% dan tidak tergencet */
+  .deskripsi, .teks-pengalaman {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-top: 15px;
+  }
+
+  /* Menyesuaikan ukuran gambar agar pas di layar HP */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}
